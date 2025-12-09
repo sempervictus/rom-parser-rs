@@ -1,0 +1,18 @@
+# Cargo
+/target/
+Cargo.lock
+
+# Build artifacts
+*.rlib
+*.so
+*.dylib
+*.dll
+*.o
+*.a
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
